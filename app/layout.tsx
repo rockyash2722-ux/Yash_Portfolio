@@ -23,7 +23,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: `${portfolio.name} | ${portfolio.role}`,
-  description: `${portfolio.name} is a 3rd-year B.Tech CSE (AI & ML) student at GLA University, actively developing foundations in programming, web development, and databases.`,
+  description: `${portfolio.name} is a 2nd-year B.Tech CSE (AI & ML) student at GLA University, actively developing foundations in programming, web development, and databases.`,
   keywords: [
     "Yash Chaudhary",
     "GLA University",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://portfolio.local",
     title: `${portfolio.name} | ${portfolio.role}`,
-    description: `${portfolio.name} - 3rd-year B.Tech Computer Science & Engineering (AI-ML) student at GLA University.`,
+    description: `${portfolio.name} - 2nd-year B.Tech Computer Science & Engineering (AI-ML) student at GLA University.`,
     siteName: `${portfolio.name} Portfolio`,
   },
   robots: {

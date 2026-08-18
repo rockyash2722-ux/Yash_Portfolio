@@ -101,7 +101,7 @@ export default function Contact() {
               <div className="flex items-start gap-3 p-4 rounded-xl bg-cyan-950/30 border border-cyan-800/30 text-xs text-slate-300">
                 <Sparkles className="w-4 h-4 text-cyan-400 flex-shrink-0 mt-0.5" />
                 <p>
-                  As a 3rd-year student at GLA University, I regularly monitor this mailbox for internship and academic opportunities.
+                  As a 2nd-year student at GLA University, I regularly monitor this mailbox for internship and academic opportunities.
                 </p>
               </div>
             </div>

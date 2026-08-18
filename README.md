@@ -1,6 +1,6 @@
 # Yash Chaudhary — Personal Portfolio
 
-A modern, high-performance developer portfolio website built for **Yash Chaudhary**, 3rd-Year B.Tech Computer Science & Engineering (AI-ML) student at **GLA University**.
+A modern, high-performance developer portfolio website built for **Yash Chaudhary**, 2nd-Year B.Tech Computer Science & Engineering (AI-ML) student at **GLA University**.
 
 Built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**.
 

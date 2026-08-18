@@ -130,7 +130,7 @@ export default function Hero() {
             {/* Honest Status Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-950/40 border border-cyan-500/30 text-cyan-300 text-xs sm:text-sm font-medium backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
-              <span>GLA University &bull; 3rd Year Undergrad</span>
+              <span>GLA University &bull; 2nd Year Undergrad</span>
             </div>
 
             {/* Name & Role */}
@@ -262,7 +262,7 @@ export default function Hero() {
                     <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
                     <span>Learning & Skill Building</span>
                   </span>
-                  <span className="text-slate-500">Year 3 / 4</span>
+                  <span className="text-slate-500">Year 2 / 4</span>
                 </div>
               </div>
             </div>

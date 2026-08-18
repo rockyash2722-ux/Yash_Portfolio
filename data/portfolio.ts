@@ -70,13 +70,13 @@ export const portfolio = {
   about: {
     heading: "Building foundations in AI, Machine Learning & Modern Computing",
     bio: [
-      "I am a 3rd-year B.Tech student in Computer Science & Engineering with a specialization in Artificial Intelligence and Machine Learning at GLA University.",
+      "I am a 2nd-year B.Tech student in Computer Science & Engineering with a specialization in Artificial Intelligence and Machine Learning at GLA University.",
       "Currently, I am actively developing my technical capabilities across programming, web interfaces, and databases while learning core computer science and AI/ML principles.",
       "My immediate goal is to strengthen my practical problem-solving skills, build rigorous software projects, and prepare for competitive internships and future placement opportunities."
     ],
     highlights: [
       { label: "Degree Program", value: "B.Tech CSE (AI & ML)" },
-      { label: "Current Status", value: "3rd Year Undergraduate" },
+      { label: "Current Status", value: "2nd Year Undergraduate" },
       { label: "Institution", value: "GLA University" },
       { label: "Academic Standing", value: "70% Current Aggregate" }
     ]
@@ -88,7 +88,7 @@ export const portfolio = {
       degree: "Bachelor of Technology (B.Tech)",
       field: "Computer Science & Engineering — Artificial Intelligence & Machine Learning",
       period: "2025 — 2029",
-      currentYear: "3rd Year",
+      currentYear: "2nd Year",
       score: "70%",
       description: "Undergraduate curriculum covering computer science fundamentals, object-oriented paradigms, data structures, database management systems, and introductory artificial intelligence & machine learning concepts."
     },

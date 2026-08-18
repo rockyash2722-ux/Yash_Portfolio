@@ -105,7 +105,7 @@ export default function Skills() {
             </div>
           </div>
           <span className="text-xs font-mono px-3 py-1.5 rounded-full bg-cyan-950/40 border border-cyan-800/50 text-cyan-300 flex-shrink-0">
-            3rd Year Pipeline
+            2nd Year Pipeline
           </span>
         </div>
       </div>
